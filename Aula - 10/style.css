@@ -1,0 +1,47 @@
+@charset "UTF-8";
+
+/* Configurações globais para evitar problemas de espaçamento */
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Fundo da página com o degradê da paleta Ocean Blue */
+body {
+    background-image: linear-gradient(to right, #0D619B, #1DA1DF, #14B2C2, #87D5F0);
+    background-attachment: fixed;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Estilização da caixa branca central */
+main {
+    background-color: #FFFFFF;
+    width: 600px;
+    max-width: 90%; /* Garante que funcione bem em telas menores */
+    padding: 20px;
+    margin: auto; /* Centraliza a caixa horizontalmente */
+    margin-top: 40px;
+    border-radius: 10px; /* Cantos arredondados */
+    box-shadow: 5px 5px 15px rgba(7, 45, 73, 0.5); /* Sombra suave */
+}
+
+/* Título principal */
+h1 {
+    color: #0D619B; /* Azul mais escuro da paleta */
+    text-align: center;
+    text-shadow: 1px 1px 2px rgba(13, 97, 155, 0.3);
+}
+
+/* Subtítulos dos capítulos */
+h2 {
+    color: #14B2C2; /* Azul-turquesa da paleta */
+    font-size: 1.1em;
+}
+
+/* Parágrafos */
+p {
+    text-align: justify;
+    color: #333333;
+    line-height: 1.5; /* Espaçamento entre linhas para facilitar a leitura */
+    font-size: 0.9em;
+}

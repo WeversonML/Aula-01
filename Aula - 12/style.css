@@ -1,0 +1,96 @@
+/* Estilos gerais da página para facilitar a visualização */
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #f4f4f9;
+}
+
+section {
+    margin-bottom: 30px;
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Estilo padrão para as caixinhas */
+.item {
+    background-color: #4a90e2;
+    color: white;
+    padding: 15px 25px;
+    margin: 5px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* =========================================
+   EXERCÍCIO 1: Contêiner flexbox simples
+   ========================================= */
+.container-ex1 {
+    display: flex; /* Ativa o Flexbox e coloca os itens lado a lado */
+    border: 2px dashed #ccc;
+    padding: 10px;
+}
+
+/* =========================================
+   EXERCÍCIO 2: Flex-grow 1 + Hover
+   ========================================= */
+.container-ex2 {
+    display: flex;
+    gap: 10px; /* Espaço entre os itens */
+}
+
+.item-ex2 {
+    flex-grow: 1; /* Faz todos crescerem igualmente para ocupar todo o espaço */
+    background-color: #50b83c;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s ease; /* Suaviza a transição de cor */
+}
+
+/* ":hover" ativa quando o mouse passa por cima do elemento */
+.item-ex2:hover {
+    background-color: #2e7d32; /* Muda a cor de fundo */
+    text-decoration: underline; /* Adiciona o traço embaixo do texto */
+    border-bottom: 4px solid #1b5e20; /* Adiciona um traço na borda inferior da caixa */
+}
+
+/* =========================================
+   EXERCÍCIO 3: 5 itens, 3º cresce 2x + Active
+   ========================================= */
+.container-ex3 {
+    display: flex;
+    gap: 10px;
+}
+
+.item-ex3 {
+    flex-grow: 1; /* Tamanho base de crescimento (1 parte) */
+    background-color: #ff9800;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    user-select: none; /* Evita selecionar o texto ao clicar rápido */
+}
+
+/* O terceiro item recebe o dobro do fator de crescimento */
+.item-ex3.destaque {
+    flex-grow: 2; /* Cresce 2x mais que os itens com flex-grow: 1 */
+}
+
+/* ":active" ativa no momento em que o botão do mouse é pressionado (clicado) */
+.item-ex3:active {
+    background-color: #9c27b0; /* Muda para roxo enquanto estiver clicando */
+}
+
+/* =========================================
+   EXERCÍCIO 4: Alinhar itens à direita
+   ========================================= */
+.container-ex4 {
+    display: flex;
+    justify-content: flex-end; /* Empurra todos os itens para o final (direita) */
+    border: 2px dashed #ccc;
+    padding: 10px;
+}
